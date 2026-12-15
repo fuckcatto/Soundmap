@@ -1,4 +1,22 @@
-# Quietmap 0.6
+<img src="docs/readme/cover.svg" width="100%" alt="Soundmap — illustrated project cover">
+
+<p align="center"><a href="#four-tools"><b>Explore the tools</b></a> · <a href="#deployment">Run the server</a> · <a href="#automatic-catalog-source">Data availability</a> · <a href="#sources-and-credits">Credits</a></p>
+
+**Quietmap 0.6** is a fan-built companion for Soundmap. It is not affiliated with Soundmap.
+
+| Tool | Availability |
+|---|---|
+| Artist Guesser | Bundled artist dataset; server-backed solver |
+| Collection Value | Requires an authorized collection source |
+| Song Finder | Requires authorized shared ownership records |
+| Epic Finder | Requires authorized numbered records |
+
+<details><summary>Why does a search say unavailable?</summary>
+
+No verified official public developer API is configured. A missing catalog does not mean an empty collection or zero value. Artist guessing works independently from the optional authorized feeds. No Soundmap account credentials are needed in the UI.
+
+</details>
+
 Unofficial fan tools, not affiliated with Soundmap.
 
 ## Deployment
