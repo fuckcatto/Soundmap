@@ -4,6 +4,8 @@
 
 <p><a href="#history"><img src="docs/readme/action-0.svg" width="180" alt="Project history"></a> <a href="#project-rules"><img src="docs/readme/action-1.svg" width="180" alt="Restrictions"></a></p>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/overview-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme/overview-light.svg"><img src="docs/readme/overview-dark.svg" width="100%" alt="Browser / Node.js; Discontinued; See existing license; No active support; Historical artist guesser; Historical catalog tools; Third-party dataset license"></picture>
+
 ## Overview
 
 A discontinued, unofficial Soundmap companion project. Its former tools included artist guessing, collection valuation and catalog search.
@@ -23,3 +25,14 @@ The bundled artist dataset has its own [license](LICENSE-artist-data.txt). The p
 - The project is abandoned. Quietmap-owned source code may not be copied, modified, reused or redistributed without permission. This does not prohibit ordinary use of any existing product interface that remains available.
 - No maintenance, support or active service is promised.
 - Existing third-party dataset permissions remain governed by their own licenses, including LICENSE-artist-data.txt.
+
+<details><summary><b>Development record &amp; technical information</b></summary>
+
+Historical Soundmap fan tools. No maintenance or live service is promised.
+
+- Platform: Browser / Node.js
+- Source: See existing license
+- Product: No active support
+- [Commit history](https://github.com/fuckcatto/Soundmap/commits) · [Social artwork](docs/readme/social-preview.svg)
+
+</details>
